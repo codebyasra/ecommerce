@@ -40,4 +40,9 @@ Used Pandas, Matplotlib and Seaborn to process SQL query results and visualize c
 ## 🎯 Conclusion
 This project demonstrates practical SQL querying, relational data analysis, business-oriented problem solving and Python-based data visualization.
 
-## dataset link = https://www.kaggle.com/datasets/narendrabariha/e-commerce-target-sales-dataset
+## Connect with me
+LinkedIn: https://www.linkedin.com/in/masulaasrafathima
+Email:asrafathima1133@gmail.com
+GitHub:https://github.com/codebyasra/ecommerce
+dataset link : https://www.kaggle.com/datasets/narendrabariha/e-commerce-target-sales-dataset
+project link :
