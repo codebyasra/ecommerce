@@ -44,5 +44,5 @@ This project demonstrates practical SQL querying, relational data analysis, busi
 LinkedIn: https://www.linkedin.com/in/masulaasrafathima
 Email:asrafathima1133@gmail.com
 GitHub:https://github.com/codebyasra/ecommerce
-dataset link : https://www.kaggle.com/datasets/narendrabariha/e-commerce-target-sales-dataset
-project link :
+Dataset link : https://www.kaggle.com/datasets/narendrabariha/e-commerce-target-sales-dataset
+Queries link : https://colab.research.google.com/drive/1p2gtuVBB7WR9-U9i3J2Erj9P1FHWq2Qt?usp=sharing
